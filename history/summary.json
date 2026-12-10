@@ -44,22 +44,22 @@
     "url": "https://stainfreeforlife.com/",
     "icon": "https://icons.duckduckgo.com/ip3/stainfreeforlife.com.ico",
     "slug": "customer-warranty-registration",
-    "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "84.64%",
-    "uptimeWeek": "97.81%",
-    "uptimeMonth": "99.49%",
-    "uptimeYear": "99.88%",
+    "status": "up",
+    "uptime": "99.88%",
+    "uptimeDay": "63.38%",
+    "uptimeWeek": "94.77%",
+    "uptimeMonth": "98.80%",
+    "uptimeYear": "99.82%",
     "time": 697,
-    "timeDay": 2553,
-    "timeWeek": 1029,
-    "timeMonth": 660,
+    "timeDay": 1933,
+    "timeWeek": 992,
+    "timeMonth": 662,
     "timeYear": 730,
     "dailyMinutesDown": {
       "2026-07-05": 131,
       "2026-09-12": 250,
       "2026-11-08": 37,
-      "2026-12-10": 221
+      "2026-12-10": 527
     }
   },
   {
@@ -68,18 +68,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.abingdonflooring.co.uk.ico",
     "slug": "afl-homepage",
     "status": "up",
-    "uptime": "99.76%",
-    "uptimeDay": "99.26%",
-    "uptimeWeek": "99.51%",
-    "uptimeMonth": "98.85%",
-    "uptimeYear": "99.16%",
+    "uptime": "99.75%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.61%",
+    "uptimeMonth": "98.87%",
+    "uptimeYear": "99.15%",
     "time": 1229,
-    "timeDay": 637,
+    "timeDay": 670,
     "timeWeek": 1971,
-    "timeMonth": 1379,
+    "timeMonth": 1294,
     "timeYear": 1002,
     "dailyMinutesDown": {
-      "2026-06-29": 25,
+      "2026-06-29": 130,
       "2026-06-30": 240,
       "2026-07-01": 136,
       "2026-07-02": 159,
@@ -133,8 +133,7 @@
       "2026-12-01": 66,
       "2026-12-02": 335,
       "2026-12-06": 20,
-      "2026-12-07": 18,
-      "2026-12-10": 11
+      "2026-12-07": 18
     }
   }
 ]
