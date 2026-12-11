@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 928,
-    "timeDay": 390,
-    "timeWeek": 508,
-    "timeMonth": 527,
-    "timeYear": 1163,
+    "time": 927,
+    "timeDay": 580,
+    "timeWeek": 502,
+    "timeMonth": 533,
+    "timeYear": 1160,
     "dailyMinutesDown": {
       "2026-09-29": 97
     }
@@ -31,10 +31,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 836,
-    "timeDay": 554,
-    "timeWeek": 603,
-    "timeMonth": 658,
-    "timeYear": 874,
+    "timeDay": 642,
+    "timeWeek": 587,
+    "timeMonth": 660,
+    "timeYear": 873,
     "dailyMinutesDown": {
       "2026-10-05": 34
     }
@@ -44,22 +44,23 @@
     "url": "https://stainfreeforlife.com/",
     "icon": "https://icons.duckduckgo.com/ip3/stainfreeforlife.com.ico",
     "slug": "customer-warranty-registration",
-    "status": "up",
+    "status": "down",
     "uptime": "99.88%",
-    "uptimeDay": "63.38%",
-    "uptimeWeek": "94.77%",
-    "uptimeMonth": "98.80%",
-    "uptimeYear": "99.82%",
-    "time": 697,
-    "timeDay": 1933,
-    "timeWeek": 992,
-    "timeMonth": 662,
-    "timeYear": 730,
+    "uptimeDay": "61.13%",
+    "uptimeWeek": "94.45%",
+    "uptimeMonth": "98.72%",
+    "uptimeYear": "99.81%",
+    "time": 709,
+    "timeDay": 2791,
+    "timeWeek": 1406,
+    "timeMonth": 803,
+    "timeYear": 749,
     "dailyMinutesDown": {
       "2026-07-05": 131,
       "2026-09-12": 250,
       "2026-11-08": 37,
-      "2026-12-10": 527
+      "2026-12-10": 530,
+      "2026-12-11": 29
     }
   },
   {
@@ -73,10 +74,10 @@
     "uptimeWeek": "99.44%",
     "uptimeMonth": "98.83%",
     "uptimeYear": "99.16%",
-    "time": 1225,
-    "timeDay": 1017,
-    "timeWeek": 1979,
-    "timeMonth": 1299,
+    "time": 1226,
+    "timeDay": 1210,
+    "timeWeek": 1971,
+    "timeMonth": 1301,
     "timeYear": 1005,
     "dailyMinutesDown": {
       "2026-06-29": 25,
