@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 917,
-    "timeDay": 548,
-    "timeWeek": 506,
+    "timeDay": 625,
+    "timeWeek": 517,
     "timeMonth": 543,
-    "timeYear": 1155,
+    "timeYear": 1152,
     "dailyMinutesDown": {
       "2026-09-29": 97
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 836,
-    "timeDay": 586,
-    "timeWeek": 572,
-    "timeMonth": 662,
-    "timeYear": 871,
+    "time": 833,
+    "timeDay": 777,
+    "timeWeek": 591,
+    "timeMonth": 663,
+    "timeYear": 870,
     "dailyMinutesDown": {
       "2026-10-05": 34
     }
@@ -51,10 +51,10 @@
     "uptimeMonth": "98.67%",
     "uptimeYear": "99.81%",
     "time": 711,
-    "timeDay": 557,
-    "timeWeek": 1316,
+    "timeDay": 656,
+    "timeWeek": 1324,
     "timeMonth": 829,
-    "timeYear": 751,
+    "timeYear": 750,
     "dailyMinutesDown": {
       "2026-07-05": 131,
       "2026-09-12": 250,
@@ -70,16 +70,17 @@
     "slug": "afl-homepage",
     "status": "up",
     "uptime": "99.77%",
-    "uptimeDay": "97.19%",
-    "uptimeWeek": "98.61%",
-    "uptimeMonth": "98.59%",
-    "uptimeYear": "99.22%",
+    "uptimeDay": "97.61%",
+    "uptimeWeek": "98.67%",
+    "uptimeMonth": "98.61%",
+    "uptimeYear": "99.21%",
     "time": 1284,
-    "timeDay": 568,
-    "timeWeek": 1351,
-    "timeMonth": 1149,
+    "timeDay": 575,
+    "timeWeek": 672,
+    "timeMonth": 1152,
     "timeYear": 985,
     "dailyMinutesDown": {
+      "2026-07-01": 49,
       "2026-07-02": 159,
       "2026-07-03": 63,
       "2026-07-04": 84,
@@ -134,7 +135,7 @@
       "2026-12-07": 18,
       "2026-12-10": 18,
       "2026-12-12": 64,
-      "2026-12-13": 41
+      "2026-12-13": 35
     }
   }
 ]
