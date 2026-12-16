@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 917,
-    "timeDay": 586,
-    "timeWeek": 549,
-    "timeMonth": 549,
-    "timeYear": 1150,
+    "timeDay": 813,
+    "timeWeek": 583,
+    "timeMonth": 556,
+    "timeYear": 1148,
     "dailyMinutesDown": {
       "2026-09-29": 97
     }
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 834,
-    "timeDay": 831,
-    "timeWeek": 634,
-    "timeMonth": 667,
+    "timeDay": 806,
+    "timeWeek": 684,
+    "timeMonth": 669,
     "timeYear": 870,
     "dailyMinutesDown": {
       "2026-10-05": 34
@@ -51,9 +51,9 @@
     "uptimeMonth": "98.67%",
     "uptimeYear": "99.81%",
     "time": 712,
-    "timeDay": 632,
-    "timeWeek": 1342,
-    "timeMonth": 835,
+    "timeDay": 666,
+    "timeWeek": 1361,
+    "timeMonth": 836,
     "timeYear": 750,
     "dailyMinutesDown": {
       "2026-07-05": 131,
@@ -69,18 +69,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.abingdonflooring.co.uk.ico",
     "slug": "afl-homepage",
     "status": "up",
-    "uptime": "99.78%",
-    "uptimeDay": "99.45%",
-    "uptimeWeek": "98.61%",
-    "uptimeMonth": "98.55%",
-    "uptimeYear": "99.23%",
-    "time": 1238,
-    "timeDay": 627,
-    "timeWeek": 653,
+    "uptime": "99.77%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "98.68%",
+    "uptimeMonth": "98.57%",
+    "uptimeYear": "99.22%",
+    "time": 1235,
+    "timeDay": 663,
+    "timeWeek": 661,
     "timeMonth": 1066,
     "timeYear": 974,
     "dailyMinutesDown": {
-      "2026-07-02": 73,
+      "2026-07-02": 159,
       "2026-07-03": 63,
       "2026-07-04": 84,
       "2026-07-05": 207,
@@ -135,8 +135,7 @@
       "2026-12-10": 18,
       "2026-12-12": 64,
       "2026-12-13": 35,
-      "2026-12-14": 17,
-      "2026-12-15": 8
+      "2026-12-14": 17
     }
   }
 ]
