@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 917,
-    "timeDay": 575,
-    "timeWeek": 609,
-    "timeMonth": 559,
-    "timeYear": 1146,
+    "time": 916,
+    "timeDay": 371,
+    "timeWeek": 579,
+    "timeMonth": 551,
+    "timeYear": 1142,
     "dailyMinutesDown": {
       "2026-09-29": 97
     }
@@ -31,10 +31,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 835,
-    "timeDay": 892,
-    "timeWeek": 733,
-    "timeMonth": 679,
-    "timeYear": 870,
+    "timeDay": 527,
+    "timeWeek": 716,
+    "timeMonth": 671,
+    "timeYear": 868,
     "dailyMinutesDown": {
       "2026-10-05": 34
     }
@@ -47,14 +47,14 @@
     "status": "up",
     "uptime": "99.88%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "99.47%",
+    "uptimeWeek": "99.73%",
     "uptimeMonth": "98.67%",
     "uptimeYear": "99.81%",
     "time": 710,
-    "timeDay": 609,
-    "timeWeek": 1137,
-    "timeMonth": 842,
-    "timeYear": 749,
+    "timeDay": 407,
+    "timeWeek": 714,
+    "timeMonth": 835,
+    "timeYear": 748,
     "dailyMinutesDown": {
       "2026-07-05": 131,
       "2026-09-12": 250,
@@ -70,17 +70,17 @@
     "slug": "afl-homepage",
     "status": "up",
     "uptime": "99.78%",
-    "uptimeDay": "99.07%",
-    "uptimeWeek": "98.73%",
-    "uptimeMonth": "98.54%",
-    "uptimeYear": "99.24%",
-    "time": 1138,
-    "timeDay": 892,
-    "timeWeek": 674,
-    "timeMonth": 993,
-    "timeYear": 960,
+    "uptimeDay": "99.59%",
+    "uptimeWeek": "98.80%",
+    "uptimeMonth": "98.55%",
+    "uptimeYear": "99.23%",
+    "time": 1142,
+    "timeDay": 1068,
+    "timeWeek": 701,
+    "timeMonth": 1006,
+    "timeYear": 963,
     "dailyMinutesDown": {
-      "2026-07-02": 29,
+      "2026-07-02": 73,
       "2026-07-03": 63,
       "2026-07-04": 84,
       "2026-07-05": 207,
@@ -136,7 +136,7 @@
       "2026-12-12": 64,
       "2026-12-13": 35,
       "2026-12-14": 17,
-      "2026-12-17": 13
+      "2026-12-17": 6
     }
   }
 ]
