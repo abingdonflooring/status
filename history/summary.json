@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 916,
-    "timeDay": 374,
-    "timeWeek": 568,
-    "timeMonth": 554,
-    "timeYear": 1134,
+    "timeDay": 403,
+    "timeWeek": 551,
+    "timeMonth": 544,
+    "timeYear": 1131,
     "dailyMinutesDown": {
       "2026-09-29": 97
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 833,
-    "timeDay": 460,
-    "timeWeek": 730,
-    "timeMonth": 681,
-    "timeYear": 866,
+    "time": 832,
+    "timeDay": 481,
+    "timeWeek": 702,
+    "timeMonth": 671,
+    "timeYear": 864,
     "dailyMinutesDown": {
       "2026-10-05": 34
     }
@@ -50,11 +50,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.67%",
     "uptimeYear": "99.81%",
-    "time": 710,
-    "timeDay": 394,
-    "timeWeek": 571,
-    "timeMonth": 840,
-    "timeYear": 745,
+    "time": 709,
+    "timeDay": 384,
+    "timeWeek": 546,
+    "timeMonth": 834,
+    "timeYear": 744,
     "dailyMinutesDown": {
       "2026-07-05": 131,
       "2026-09-12": 250,
@@ -68,16 +68,16 @@
     "url": "https://www.abingdonflooring.co.uk",
     "icon": "https://icons.duckduckgo.com/ip3/www.abingdonflooring.co.uk.ico",
     "slug": "afl-homepage",
-    "status": "up",
+    "status": "down",
     "uptime": "99.78%",
-    "uptimeDay": "96.79%",
-    "uptimeWeek": "99.48%",
-    "uptimeMonth": "98.53%",
+    "uptimeDay": "97.19%",
+    "uptimeWeek": "99.54%",
+    "uptimeMonth": "98.55%",
     "uptimeYear": "99.25%",
-    "time": 1146,
-    "timeDay": 769,
-    "timeWeek": 697,
-    "timeMonth": 873,
+    "time": 1139,
+    "timeDay": 753,
+    "timeWeek": 694,
+    "timeMonth": 860,
     "timeYear": 920,
     "dailyMinutesDown": {
       "2026-07-04": 84,
@@ -135,7 +135,7 @@
       "2026-12-13": 35,
       "2026-12-14": 17,
       "2026-12-17": 6,
-      "2026-12-21": 46
+      "2026-12-21": 40
     }
   }
 ]
