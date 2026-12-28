@@ -68,16 +68,16 @@
     "url": "https://www.abingdonflooring.co.uk",
     "icon": "https://icons.duckduckgo.com/ip3/www.abingdonflooring.co.uk.ico",
     "slug": "afl-homepage",
-    "status": "up",
+    "status": "down",
     "uptime": "99.79%",
-    "uptimeDay": "94.17%",
-    "uptimeWeek": "98.52%",
-    "uptimeMonth": "98.25%",
+    "uptimeDay": "94.58%",
+    "uptimeWeek": "98.58%",
+    "uptimeMonth": "98.26%",
     "uptimeYear": "99.28%",
-    "time": 1068,
-    "timeDay": 640,
-    "timeWeek": 666,
-    "timeMonth": 779,
+    "time": 1065,
+    "timeDay": 633,
+    "timeWeek": 670,
+    "timeMonth": 778,
     "timeYear": 875,
     "dailyMinutesDown": {
       "2026-07-07": 34,
@@ -138,7 +138,7 @@
       "2026-12-22": 4,
       "2026-12-24": 16,
       "2026-12-25": 17,
-      "2026-12-28": 84
+      "2026-12-28": 78
     }
   }
 ]
